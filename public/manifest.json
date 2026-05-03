@@ -1,0 +1,849 @@
+{
+  "clips": [
+    {
+      "id": 1,
+      "label": "I don't always leave a company",
+      "url": "media/audio/01 - I don_t always leave a company.m4a"
+    },
+    {
+      "id": 2,
+      "label": "coupons",
+      "url": "media/audio/02 - coupons.m4a"
+    },
+    {
+      "id": 3,
+      "label": "focus",
+      "url": "media/audio/03 - focus.m4a"
+    },
+    {
+      "id": 4,
+      "label": "foqoose",
+      "url": "media/audio/04 - foqoose.m4a"
+    },
+    {
+      "id": 5,
+      "label": "we",
+      "url": "media/audio/05 - we.m4a"
+    },
+    {
+      "id": 6,
+      "label": "have",
+      "url": "media/audio/06 - have.m4a"
+    },
+    {
+      "id": 7,
+      "label": "guys",
+      "url": "media/audio/07 - guys.m4a"
+    },
+    {
+      "id": 8,
+      "label": "smugmug",
+      "url": "media/audio/08 - smugmug.m4a"
+    },
+    {
+      "id": 9,
+      "label": "haley",
+      "url": "media/audio/09 - haley.m4a"
+    },
+    {
+      "id": 10,
+      "label": "stay thirsty",
+      "url": "media/audio/10 - stay thirsty.m4a"
+    },
+    {
+      "id": 11,
+      "label": "my friend",
+      "url": "media/audio/11 - my friend.m4a"
+    },
+    {
+      "id": 12,
+      "label": "stay thirsty my friend",
+      "url": "media/audio/12 - stay thirsty my friend.m4a"
+    },
+    {
+      "id": 13,
+      "label": "stay thirsty my friends",
+      "url": "media/audio/13 - stay thirsty my friends.m4a"
+    },
+    {
+      "id": 14,
+      "label": "i don't always",
+      "url": "media/audio/14 - i don_t always.m4a"
+    },
+    {
+      "id": 15,
+      "label": "but when I do",
+      "url": "media/audio/15 - but when I do.m4a"
+    },
+    {
+      "id": 16,
+      "label": "i prefer",
+      "url": "media/audio/16- i prefer.m4a"
+    },
+    {
+      "id": 17,
+      "label": "dos equis",
+      "url": "media/audio/17 - dos equis.m4a"
+    },
+    {
+      "id": 18,
+      "label": "hackathon",
+      "url": "media/audio/18 - hackathon.m4a"
+    },
+    {
+      "id": 19,
+      "label": "welcome to smugmug",
+      "url": "media/audio/19 - welcome to smugmug.m4a"
+    },
+    {
+      "id": 20,
+      "label": "e-e-van",
+      "url": "media/audio/20 - e-e-van.m4a"
+    },
+    {
+      "id": 21,
+      "label": "old boss",
+      "url": "media/audio/21 - old boss.m4a"
+    },
+    {
+      "id": 22,
+      "label": "new boss",
+      "url": "media/audio/22 - new boss.m4a"
+    },
+    {
+      "id": 23,
+      "label": "in QA",
+      "url": "media/audio/23 - in QA.m4a"
+    },
+    {
+      "id": 24,
+      "label": "on product",
+      "url": "media/audio/24 - on product.m4a"
+    },
+    {
+      "id": 25,
+      "label": "in engineering",
+      "url": "media/audio/25 - in engineering.m4a"
+    },
+    {
+      "id": 26,
+      "label": "went live",
+      "url": "media/audio/26 - went live.m4a"
+    },
+    {
+      "id": 27,
+      "label": "what",
+      "url": "media/audio/27 - what.m4a"
+    },
+    {
+      "id": 28,
+      "label": "why",
+      "url": "media/audio/28 - why.m4a"
+    },
+    {
+      "id": 29,
+      "label": "how",
+      "url": "media/audio/29 - how.m4a"
+    },
+    {
+      "id": 30,
+      "label": "hello",
+      "url": "media/audio/30 - hello.m4a"
+    },
+    {
+      "id": 31,
+      "label": "goodbye",
+      "url": "media/audio/31 - goodbye.m4a"
+    },
+    {
+      "id": 32,
+      "label": "this",
+      "url": "media/audio/32 - this.m4a"
+    },
+    {
+      "id": 33,
+      "label": "is",
+      "url": "media/audio/33 - is.m4a"
+    },
+    {
+      "id": 34,
+      "label": "and",
+      "url": "media/audio/34 - and.m4a"
+    },
+    {
+      "id": 36,
+      "label": "but",
+      "url": "media/audio/36 - but.m4a"
+    },
+    {
+      "id": 37,
+      "label": "butts",
+      "url": "media/audio/37 - butts.m4a"
+    },
+    {
+      "id": 38,
+      "label": "hold onto your butts",
+      "url": "media/audio/38 - hold onto your butts.m4a"
+    },
+    {
+      "id": 39,
+      "label": "or",
+      "url": "media/audio/39 - or.m4a"
+    },
+    {
+      "id": 40,
+      "label": "thank you",
+      "url": "media/audio/40 - thank you.m4a"
+    },
+    {
+      "id": 41,
+      "label": "thank you to",
+      "url": "media/audio/41 - thank you to.m4a"
+    },
+    {
+      "id": 42,
+      "label": "reorg",
+      "url": "media/audio/42 - reorg.m4a"
+    },
+    {
+      "id": 43,
+      "label": "be nice to the new boss",
+      "url": "media/audio/43 - be nice to the new boss.m4a"
+    },
+    {
+      "id": 44,
+      "label": "blame evan",
+      "url": "media/audio/44 - blame evan.m4a"
+    },
+    {
+      "id": 45,
+      "label": "make sure",
+      "url": "media/audio/45 - make sure.m4a"
+    },
+    {
+      "id": 46,
+      "label": "you",
+      "url": "media/audio/46 - you.m4a"
+    },
+    {
+      "id": 48,
+      "label": "i think",
+      "url": "media/audio/48 - i think.m4a"
+    },
+    {
+      "id": 49,
+      "label": "people",
+      "url": "media/audio/49 - people.m4a"
+    },
+    {
+      "id": 50,
+      "label": "love",
+      "url": "media/audio/50 - love.m4a"
+    },
+    {
+      "id": 51,
+      "label": "it",
+      "url": "media/audio/51 - it.m4a"
+    },
+    {
+      "id": 52,
+      "label": "aaron",
+      "url": "media/audio/52 - aaron.m4a"
+    },
+    {
+      "id": 53,
+      "label": "gabbie",
+      "url": "media/audio/53 - gabbie.m4a"
+    },
+    {
+      "id": 54,
+      "label": "mark",
+      "url": "media/audio/54 - mark.m4a"
+    },
+    {
+      "id": 55,
+      "label": "cory",
+      "url": "media/audio/55 - cory.m4a"
+    },
+    {
+      "id": 56,
+      "label": "gia",
+      "url": "media/audio/56 - gia.m4a"
+    },
+    {
+      "id": 57,
+      "label": "sarah",
+      "url": "media/audio/57 - sarah.m4a"
+    },
+    {
+      "id": 58,
+      "label": "megan",
+      "url": "media/audio/58 - megan.m4a"
+    },
+    {
+      "id": 59,
+      "label": "dustin",
+      "url": "media/audio/59 - dustin.m4a"
+    },
+    {
+      "id": 60,
+      "label": "ivan",
+      "url": "media/audio/60 - ivan.m4a"
+    },
+    {
+      "id": 61,
+      "label": "ben",
+      "url": "media/audio/61 - ben.m4a"
+    },
+    {
+      "id": 62,
+      "label": "superfriends",
+      "url": "media/audio/62 - superfriends.m4a"
+    },
+    {
+      "id": 63,
+      "label": "Don",
+      "url": "media/audio/63 - Don.m4a"
+    },
+    {
+      "id": 64,
+      "label": "chris",
+      "url": "media/audio/64 - chris.m4a"
+    },
+    {
+      "id": 65,
+      "label": "jablo",
+      "url": "media/audio/65 - jablo.m4a"
+    },
+    {
+      "id": 66,
+      "label": "jil",
+      "url": "media/audio/66 - jil.m4a"
+    },
+    {
+      "id": 67,
+      "label": "who-lion",
+      "url": "media/audio/67 - who-lion.m4a"
+    },
+    {
+      "id": 68,
+      "label": "skopec",
+      "url": "media/audio/68 - skopec.m4a"
+    },
+    {
+      "id": 69,
+      "label": "cabbey",
+      "url": "media/audio/69 - cabbey.m4a"
+    },
+    {
+      "id": 70,
+      "label": "duc",
+      "url": "media/audio/70 - duc.m4a"
+    },
+    {
+      "id": 71,
+      "label": "danny",
+      "url": "media/audio/71 - danny.m4a"
+    },
+    {
+      "id": 72,
+      "label": "keenan",
+      "url": "media/audio/72 - keenan.m4a"
+    },
+    {
+      "id": 73,
+      "label": "cowboy",
+      "url": "media/audio/73 - cowboy.m4a"
+    },
+    {
+      "id": 74,
+      "label": "rich",
+      "url": "media/audio/74 - rich.m4a"
+    },
+    {
+      "id": 75,
+      "label": "mike",
+      "url": "media/audio/75 - mike.m4a"
+    },
+    {
+      "id": 76,
+      "label": "dale",
+      "url": "media/audio/76 - dale.m4a"
+    },
+    {
+      "id": 77,
+      "label": "dan",
+      "url": "media/audio/77 - dan.m4a"
+    },
+    {
+      "id": 78,
+      "label": "andres",
+      "url": "media/audio/78 - andres.m4a"
+    },
+    {
+      "id": 79,
+      "label": "iria",
+      "url": "media/audio/79 - iria.m4a"
+    },
+    {
+      "id": 80,
+      "label": "ian",
+      "url": "media/audio/80 - ian.m4a"
+    },
+    {
+      "id": 81,
+      "label": "sam",
+      "url": "media/audio/81 - sam.m4a"
+    },
+    {
+      "id": 82,
+      "label": "kevin",
+      "url": "media/audio/82 - kevin.m4a"
+    },
+    {
+      "id": 83,
+      "label": "adam",
+      "url": "media/audio/83 - adam.m4a"
+    },
+    {
+      "id": 84,
+      "label": "samuel",
+      "url": "media/audio/84 - samuel.m4a"
+    },
+    {
+      "id": 85,
+      "label": "mike bedar",
+      "url": "media/audio/85 - mike bedar.m4a"
+    },
+    {
+      "id": 86,
+      "label": "bobby",
+      "url": "media/audio/86 - bobby.m4a"
+    },
+    {
+      "id": 87,
+      "label": "alex",
+      "url": "media/audio/87 - alex.m4a"
+    },
+    {
+      "id": 87,
+      "label": "lee",
+      "url": "media/audio/87 - lee.m4a"
+    },
+    {
+      "id": 88,
+      "label": "luke",
+      "url": "media/audio/88 - luke.m4a"
+    },
+    {
+      "id": 89,
+      "label": "why so serious ivan",
+      "url": "media/audio/89 - why so serious ivan.m4a"
+    },
+    {
+      "id": 90,
+      "label": "smuggy",
+      "url": "media/audio/90 - smuggy.m4a"
+    },
+    {
+      "id": 91,
+      "label": "look",
+      "url": "media/audio/91 - look.m4a"
+    },
+    {
+      "id": 92,
+      "label": "would",
+      "url": "media/audio/92 - would.m4a"
+    },
+    {
+      "id": 93,
+      "label": "looking",
+      "url": "media/audio/93 - looking.m4a"
+    },
+    {
+      "id": 94,
+      "label": "into this",
+      "url": "media/audio/94 - into this.m4a"
+    },
+    {
+      "id": 95,
+      "label": "luke, are you going to look into this",
+      "url": "media/audio/95 - luke, are you going to look into this.m4a"
+    },
+    {
+      "id": 96,
+      "label": "i hope",
+      "url": "media/audio/96 - i hope.m4a"
+    },
+    {
+      "id": 97,
+      "label": "you can",
+      "url": "media/audio/97 - you can.m4a"
+    },
+    {
+      "id": 98,
+      "label": "ing",
+      "url": "media/audio/98 - ing.m4a"
+    },
+    {
+      "id": 99,
+      "label": "want",
+      "url": "media/audio/99 - want.m4a"
+    },
+    {
+      "id": 100,
+      "label": "ed",
+      "url": "media/audio/100 - ed.m4a"
+    },
+    {
+      "id": 101,
+      "label": "the",
+      "url": "media/audio/101 - the.m4a"
+    },
+    {
+      "id": 102,
+      "label": "if",
+      "url": "media/audio/102 - if.m4a"
+    },
+    {
+      "id": 103,
+      "label": "there was a bug",
+      "url": "media/audio/103 - there was a bug.m4a"
+    },
+    {
+      "id": 104,
+      "label": "bug",
+      "url": "media/audio/104 - bug.m4a"
+    },
+    {
+      "id": 105,
+      "label": "with",
+      "url": "media/audio/105 - with.m4a"
+    },
+    {
+      "id": 107,
+      "label": "fixed",
+      "url": "media/audio/107 - fixed.m4a"
+    },
+    {
+      "id": 108,
+      "label": "has been",
+      "url": "media/audio/108 - has been.m4a"
+    },
+    {
+      "id": 109,
+      "label": "that",
+      "url": "media/audio/109 - that.m4a"
+    },
+    {
+      "id": 110,
+      "label": "shipped",
+      "url": "media/audio/110 - shipped.m4a"
+    },
+    {
+      "id": 111,
+      "label": "ship it",
+      "url": "media/audio/111 - ship it.m4a"
+    },
+    {
+      "id": 112,
+      "label": "buenos dias",
+      "url": "media/audio/112 - buenos dias.m4a"
+    },
+    {
+      "id": 113,
+      "label": "on",
+      "url": "media/audio/113 - on.m4a"
+    },
+    {
+      "id": 114,
+      "label": "uh",
+      "url": "media/audio/114 - uh.m4a"
+    },
+    {
+      "id": 115,
+      "label": "a",
+      "url": "media/audio/115 - a.m4a"
+    },
+    {
+      "id": 116,
+      "label": "have",
+      "url": "media/audio/116 - have.m4a"
+    },
+    {
+      "id": 117,
+      "label": "I",
+      "url": "media/audio/117 - I.m4a"
+    },
+    {
+      "id": 118,
+      "label": "you",
+      "url": "media/audio/118 - you.m4a"
+    },
+    {
+      "id": 119,
+      "label": "to",
+      "url": "media/audio/119 - to.m4a"
+    },
+    {
+      "id": 120,
+      "label": "need",
+      "url": "media/audio/120 - need.m4a"
+    },
+    {
+      "id": 121,
+      "label": "ship",
+      "url": "media/audio/121 - ship.m4a"
+    },
+    {
+      "id": 122,
+      "label": "you are",
+      "url": "media/audio/122 - you are.m4a"
+    },
+    {
+      "id": 123,
+      "label": "not",
+      "url": "media/audio/123 - not.m4a"
+    },
+    {
+      "id": 124,
+      "label": "dead",
+      "url": "media/audio/124 - dead.m4a"
+    },
+    {
+      "id": 125,
+      "label": "giberti",
+      "url": "media/audio/125 - giberti.m4a"
+    },
+    {
+      "id": 126,
+      "label": "erik",
+      "url": "media/audio/126 - erik.m4a"
+    },
+    {
+      "id": 127,
+      "label": "ping",
+      "url": "media/audio/127 - ping.m4a"
+    },
+    {
+      "id": 128,
+      "label": "mozzie",
+      "url": "media/audio/128 - mozzie.m4a"
+    },
+    {
+      "id": 129,
+      "label": "baldy",
+      "url": "media/audio/129 - baldy.m4a"
+    },
+    {
+      "id": 130,
+      "label": "sid",
+      "url": "media/audio/130 - sid.m4a"
+    },
+    {
+      "id": 131,
+      "label": "donald",
+      "url": "media/audio/131 - donald.m4a"
+    },
+    {
+      "id": 132,
+      "label": "dana",
+      "url": "media/audio/132 - dana.m4a"
+    },
+    {
+      "id": 133,
+      "label": "kate",
+      "url": "media/audio/133 - kate.m4a"
+    },
+    {
+      "id": 134,
+      "label": "senor",
+      "url": "media/audio/134 - senor.m4a"
+    },
+    {
+      "id": 135,
+      "label": "hikmet",
+      "url": "media/audio/135 - hikmet.m4a"
+    },
+    {
+      "id": 136,
+      "label": "abomb",
+      "url": "media/audio/136 - abomb.m4a"
+    },
+    {
+      "id": 137,
+      "label": "schutz",
+      "url": "media/audio/137 - schutz.m4a"
+    },
+    {
+      "id": 138,
+      "label": "shandrew",
+      "url": "media/audio/138 - shandrew.m4a"
+    },
+    {
+      "id": 139,
+      "label": "upload",
+      "url": "media/audio/139 - upload.m4a"
+    },
+    {
+      "id": 140,
+      "label": "engagement",
+      "url": "media/audio/140 - engagement.m4a"
+    },
+    {
+      "id": 141,
+      "label": "engage",
+      "url": "media/audio/141 - engage.m4a"
+    },
+    {
+      "id": 142,
+      "label": "customize",
+      "url": "media/audio/142 - customize.m4a"
+    },
+    {
+      "id": 143,
+      "label": "growth",
+      "url": "media/audio/143 - growth.m4a"
+    },
+    {
+      "id": 144,
+      "label": "kill",
+      "url": "media/audio/144 - kill.m4a"
+    },
+    {
+      "id": 145,
+      "label": "troll",
+      "url": "media/audio/145 - troll.m4a"
+    },
+    {
+      "id": 146,
+      "label": "superlegs",
+      "url": "media/audio/146 - superlegs.m4a"
+    },
+    {
+      "id": 147,
+      "label": "hope",
+      "url": "media/audio/147 - hope.m4a"
+    },
+    {
+      "id": 148,
+      "label": "run",
+      "url": "media/audio/148 - run.m4a"
+    },
+    {
+      "id": 149,
+      "label": "go",
+      "url": "media/audio/149 - go.m4a"
+    },
+    {
+      "id": 150,
+      "label": "crows",
+      "url": "media/audio/150 - crows.m4a"
+    },
+    {
+      "id": 151,
+      "label": "eat",
+      "url": "media/audio/151 - eat.m4a"
+    },
+    {
+      "id": 152,
+      "label": "eaten",
+      "url": "media/audio/152 - eaten.m4a"
+    },
+    {
+      "id": 153,
+      "label": "values",
+      "url": "media/audio/153 - values.m4a"
+    },
+    {
+      "id": 154,
+      "label": "are",
+      "url": "media/audio/154 - are.m4a"
+    },
+    {
+      "id": 155,
+      "label": "family",
+      "url": "media/audio/155 - family.m4a"
+    },
+    {
+      "id": 156,
+      "label": "thrill",
+      "url": "media/audio/156 - thrill.m4a"
+    },
+    {
+      "id": 157,
+      "label": "customers",
+      "url": "media/audio/157 - customers.m4a"
+    },
+    {
+      "id": 158,
+      "label": "our",
+      "url": "media/audio/158 - our.m4a"
+    },
+    {
+      "id": 159,
+      "label": "deliver",
+      "url": "media/audio/159 - deliver.m4a"
+    },
+    {
+      "id": 160,
+      "label": "awesome",
+      "url": "media/audio/160 - awesome.m4a"
+    },
+    {
+      "id": 161,
+      "label": "dare",
+      "url": "media/audio/161 - dare.m4a"
+    },
+    {
+      "id": 162,
+      "label": "be",
+      "url": "media/audio/162 - be.m4a"
+    },
+    {
+      "id": 163,
+      "label": "differente",
+      "url": "media/audio/163 - differente.m4a"
+    },
+    {
+      "id": 164,
+      "label": "different",
+      "url": "media/audio/164 - different.m4a"
+    },
+    {
+      "id": 165,
+      "label": "live",
+      "url": "media/audio/165 - live.m4a"
+    },
+    {
+      "id": 166,
+      "label": "passionate",
+      "url": "media/audio/166 - passionate.m4a"
+    },
+    {
+      "id": 167,
+      "label": "ly",
+      "url": "media/audio/167 - ly.m4a"
+    },
+    {
+      "id": 168,
+      "label": "photography",
+      "url": "media/audio/168 - photography.m4a"
+    },
+    {
+      "id": 169,
+      "label": "photos",
+      "url": "media/audio/169 - photos.m4a"
+    },
+    {
+      "id": 170,
+      "label": "photo",
+      "url": "media/audio/170 - photo.m4a"
+    },
+    {
+      "id": 171,
+      "label": "s",
+      "url": "media/audio/171 - s.m4a"
+    }
+  ]
+}
